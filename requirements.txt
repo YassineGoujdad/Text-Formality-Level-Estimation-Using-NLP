@@ -1,0 +1,19 @@
+# Modèle et données
+torch
+transformers
+datasets
+accelerate
+
+# Évaluation et visualisation
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+
+# Notebook
+jupyter
+ipykernel
+
+# Application
+streamlit

@@ -1,0 +1,86 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+venv_nlp/
+
+# =========================
+# Machine Learning Models
+# =========================
+# Generated/trained models
+model/*.joblib
+model/*.pkl
+model/*.h5
+model/*.keras
+model/*.pt
+model/*.pth
+model/*.safetensors
+model/*.onnx
+
+# Keep model directory structure
+!model/.gitkeep
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data
+# =========================
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+
+# =========================
+# Logs and Reports
+# =========================
+logs/
+*.log
+reports/
+outputs/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# App
+# =========================
+app/__pycache__/
+app/.pytest_cache/
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
