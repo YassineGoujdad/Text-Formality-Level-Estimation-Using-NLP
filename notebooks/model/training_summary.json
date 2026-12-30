@@ -1,0 +1,12 @@
+{
+  "base_model": "roberta-base",
+  "best_checkpoint": "checkpoints\\checkpoint-6000",
+  "best_val_f1_macro": 0.9263451085113555,
+  "val_metrics_best_model": {
+    "eval_loss": 0.1987127661705017,
+    "eval_accuracy": 0.9262,
+    "eval_f1_macro": 0.9263451085113555,
+    "eval_mae": 0.0808,
+    "eval_qwk": 0.9620161871944868
+  }
+}

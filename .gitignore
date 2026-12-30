@@ -30,6 +30,14 @@ model/*.onnx
 # Keep model directory structure
 !model/.gitkeep
 
+# Fine-tuned RoBERTa (notebooks/model): weights are too large for git (~500 MB)
+# Small files (config, tokenizer, metrics, history) stay tracked
+*.safetensors
+*.bin
+
+# Trainer checkpoints (~2.8 GB)
+checkpoints/
+
 # =========================
 # Jupyter Notebooks
 # =========================
